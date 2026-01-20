@@ -59,3 +59,4 @@ def get_comments():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+#this is main function of this code 
